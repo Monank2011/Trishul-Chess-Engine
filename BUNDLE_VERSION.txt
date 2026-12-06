@@ -1,3 +1,0 @@
-Trishul HCE 0.23.1
-Evaluation: HCE only (THES removed)
-Bitboards: classic magic only (PEXT removed)
