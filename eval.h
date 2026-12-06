@@ -1,8 +1,0 @@
-#ifndef EVAL_H
-#define EVAL_H
-
-#include "board.h"
-
-int evaluate(const Board& board);
-
-#endif

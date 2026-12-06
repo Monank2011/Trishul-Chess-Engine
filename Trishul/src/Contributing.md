@@ -6,7 +6,7 @@ Contributions are welcome, especially from developers interested in:
 
 * C++ and low-level optimization
 * Chess-engine search
-* NNUE evaluation
+* HCE evaluation features
 * Move generation and bitboards
 * Multithreading
 * Benchmarking and testing

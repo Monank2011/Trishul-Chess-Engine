@@ -1,5 +1,5 @@
 #include "attacks.h"
-#include "magic.h"
+#include "magic_classic.h"
 #include "board.h"
 
 uint64_t knightAttacks[64];
