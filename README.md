@@ -2,6 +2,8 @@
 
 I am Monank Gohil and while I am publishing this engine I am 15 years old and this is my hobby chess engine. 
 
+Trishul is written in C++ I named it after Lord Shiva's Weapon. 
+
 When I started building it I never imagined it would become so strong but it surpassed my imagination and thus I am publishing it so other developers can help me make it even better.
 
 I have added:
